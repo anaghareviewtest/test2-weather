@@ -173,6 +173,9 @@ class WeatherApp:
 def create_footer(self):
         footer_frame = ttk.Frame(self.main_frame)
         footer_frame.grid(row=5, column=0, columnspan=2, pady=10)
+def create_footer(self):
+        footer_frame = ttk.Frame(self.main_frame)
+        footer_frame.grid(row=5, column=0, columnspan=2, pady=10)        
     def create_datetime_display(self):
         datetime_frame = ttk.Frame(self.main_frame)
         datetime_frame.grid(row=4, column=0, columnspan=2, pady=5)
