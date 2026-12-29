@@ -158,7 +158,21 @@ class WeatherApp:
                 'temp': temp_label,
                 'condition': condition_label
             })
-    
+    def create_datetime_display(self):
+        datetime_frame = ttk.Frame(self.main_frame)
+        datetime_frame.grid(row=4, column=0, columnspan=2, pady=5)
+        
+        self.date_label = ttk.Label(datetime_frame, text="Date: --")
+        self.date_label.grid(row=0, column=0, padx=5)
+        
+        self.time_label = ttk.Label(datetime_frame, text="Time: --")
+        self.time_label.grid(row=0, column=1, padx=5)
+        
+        self.last_updated_label = ttk.Label(datetime_frame, text="Last Updated: --")
+        self.last_updated_label.grid(row=0, column=2, padx=5)
+def create_footer(self):
+        footer_frame = ttk.Frame(self.main_frame)
+        footer_frame.grid(row=5, column=0, columnspan=2, pady=10)
     def create_datetime_display(self):
         datetime_frame = ttk.Frame(self.main_frame)
         datetime_frame.grid(row=4, column=0, columnspan=2, pady=5)
